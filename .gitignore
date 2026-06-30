@@ -1,0 +1,6 @@
+config.env
+memory/
+.omc/
+.DS_Store
+*.bak
+CLAUDE.md
